@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dharma Services</title>
+  <style>
+    :root {
+      --primary: #0A2E5C;
+      --secondary: #FFD700;
+      --accent: #E63946;
+      --bg: #F8F9FA;
+      --text: #212529;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; color: var(--text); background: var(--bg); }
+    header { color: white; padding: 4rem 2rem; text-align: center; }
+    header h1 { margin-bottom: .5rem; font-size: 2.5rem; }
+    header p { font-size: 1.2rem; color: var(--secondary); }
+    section { padding: 4rem 2rem; max-width: 1000px; margin: auto; }
+    h2 { color: var(--primary); margin-bottom: 1rem; text-align: center; }
+    .about, .services, .gallery, .contact { margin-top: 2rem; }
+    .services ul { display: grid; grid-template-columns: repeat(auto-fit,minmax(200px,1fr)); gap: 1rem; list-style: none; }
+    .services li { background: white; padding: 1rem; border-left: 4px solid var(--accent); box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(200px,1fr)); gap: 1rem; }
+    .gallery-grid img { width: 100%; border-radius: 8px; }
+    form { display: grid; gap: 1rem; max-width: 600px; margin: auto; }
+    input, textarea { padding: .75rem; border: 1px solid #ccc; border-radius: 5px; }
+    button { padding: .75rem; background: var(--accent); color: white; border: none; cursor: pointer; border-radius: 5px; }
+    footer { background: var(--primary); color: white; text-align: center; padding: 2rem; }
+    .social a { margin: 0 10px; color: var(--secondary); text-decoration: none; }
+    .whatsapp-float {
+      position: fixed; bottom: 20px; right: 20px; background: #25D366; color: white;
+      padding: 15px; border-radius: 50%; font-size: 24px; text-decoration: none;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <header style="background: url('https://picsum.photos/1200/500?blur=2') center/cover no-repeat;">
+    <h1>Dharma Services</h1>
+    <p>Solutions You Trust, Service You Deserve</p>
+  </header>
+
+  <section class="about">
+    <h2>About Us</h2>
+    <p><strong>Dharma Services</strong> is a trusted service provider based in Mirzapur, Uttar Pradesh. Owned by <strong>Tadkeshwar Tiwari</strong> and managed by Proprietor <strong>Avadhesh Tiwari</strong>, we specialize in delivering reliable solutions for customers all over India.</p>
+  </section>
+
+  <section class="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li>Cleaning Services</li>
+      <li>Maintenance Services</li>
+      <li>Labour Contractor</li>
+      <li>Civil Work</li>
+      <li>Custom Solutions</li>
+    </ul>
+  </section>
+
+  <section class="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery-grid">
+      <img src="https://picsum.photos/seed/1/300/200" alt="Gallery Image">
+      <img src="https://picsum.photos/seed/2/300/200" alt="Gallery Image">
+      <img src="https://picsum.photos/seed/3/300/200" alt="Gallery Image">
+      <img src="https://picsum.photos/seed/4/300/200" alt="Gallery Image">
+      <img src="https://picsum.photos/seed/5/300/200" alt="Gallery Image">
+      <img src="https://picsum.photos/seed/6/300/200" alt="Gallery Image">
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Address:</strong> Gram Nifara, Post Nadini, Dist. Mirzapur, PIN 231303, Uttar Pradesh, India</p>
+    <p><strong>Phone:</strong> 7735919392</p>
+    <p><strong>Email:</strong> tavadhesh113@gmail.com</p>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Dharma Services | All Rights Reserved</p>
+    <div class="social">
+      <a href="https://facebook.com">Facebook</a>
+      <a href="https://instagram.com">Instagram</a>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/917735919392" class="whatsapp-float">&#128172;</a>
+</body>
+</html>
