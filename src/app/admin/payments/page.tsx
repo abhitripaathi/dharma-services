@@ -1,2 +1,5 @@
-import AdminModule from "../_components/AdminModule";
-export default function Page(){return <AdminModule module="payments" />}
+import PaymentModule from "../_components/PaymentModule";
+
+export default function Page() {
+  return <PaymentModule />;
+}

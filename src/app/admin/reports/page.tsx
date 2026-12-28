@@ -1,2 +1,5 @@
-import AdminModule from "../_components/AdminModule";
-export default function Page(){return <AdminModule module="reports" />}
+import ReportsModule from "../_components/ReportsModule";
+
+export default function Page() {
+  return <ReportsModule />;
+}

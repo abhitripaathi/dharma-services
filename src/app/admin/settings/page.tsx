@@ -1,2 +1,5 @@
-import AdminModule from "../_components/AdminModule";
-export default function Page(){return <AdminModule module="settings" />}
+import SettingsModule from "../_components/SettingsModule";
+
+export default function Page() {
+  return <SettingsModule />;
+}
