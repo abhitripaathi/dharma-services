@@ -6,6 +6,7 @@ import { useEffect, useMemo, useState } from "react";
 type Employee = { id: string; name: string; designation: string; department: string };
 type DocumentPreview = { id: string; employeeId: string; employeeName: string; category: string; fileName: string; size: number; type: string };
 const categories = ["Profile photograph","Identity proof","Address proof","Bank proof","Appointment letter","Joining form","Education certificate","Other"];
+const storageKey = "dharma-services-documents-preview-v1";
 const nav = [["⌂","Overview","/admin"],["♙","Employees","/admin/employees"],["✓","Attendance","/admin/attendance"],["◷","Leave","/admin/leave"],["₹","Payroll","/admin/payroll"],["⇄","Payments","/admin/payments"],["▤","Documents","/admin/documents"],["▥","Reports","/admin/reports"],["✉","Letter Pad","/admin/letters"],["▣","ID Card Maker","/admin/id-card"],["⚙","Settings","/admin/settings"]];
 
 export default function DocumentsModule() {
@@ -17,6 +18,13 @@ export default function DocumentsModule() {
   const [error,setError] = useState("");
   const [notice,setNotice] = useState("");
   const [loading,setLoading] = useState(true);
+  const [ready,setReady] = useState(false);
+
+  useEffect(()=>{
+    try { setDocuments(JSON.parse(localStorage.getItem(storageKey)||"[]") as DocumentPreview[]); } catch { setDocuments([]); }
+    setReady(true);
+  },[]);
+  useEffect(()=>{ if(ready) localStorage.setItem(storageKey,JSON.stringify(documents)); },[documents,ready]);
 
   useEffect(()=>{
     let active=true;
